@@ -1,2 +1,29 @@
 # Copy templates/news.yml for each real update.
-[]
+- date: "2026-12-11"
+  title: "Congratulations to our Qingke team on winning First Prize and the Outstanding Team Award in the Literature Review Competition of Nanjing University’s Early Research Training Program for First-Year Students!"
+  title_zh: "祝贺青科小队荣获南京大学新生早期训练计划文献综述大赛一等奖和优秀团队奖！"
+  summary: ""
+  summary_zh: ""
+  tags: ["award"]
+  image: "assets/news/qingke-2026-12-11.jpg"
+- date: "2026-12-09"
+  title: "Welcome to Owl Lab, Ruixuan, Ziming and Aolin!"
+  title_zh: "欢迎睿轩、梓铭、奥林加入 Owl Lab！"
+  summary: ""
+  summary_zh: ""
+  tags: ["members"]
+  image: ""
+- date: "2026-11-26"
+  title: "Welcome to Owl Lab, Xinrui and Jingmei!"
+  title_zh: "欢迎欣蕊和婧媚加入 Owl Lab！"
+  summary: ""
+  summary_zh: ""
+  tags: ["members"]
+  image: ""
+- date: "2026-09-27"
+  title: "Owl Lab website launched."
+  title_zh: "Owl Lab 网站上线。"
+  summary: ""
+  summary_zh: ""
+  tags: []
+  image: ""

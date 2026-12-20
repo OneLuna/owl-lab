@@ -84,17 +84,31 @@ Assistant Professor / Research Fellow
 ::: {.editorial-section .home-compact}
 ::: {.section-head}
 <span class="section-number">Recent</span>
+
 ## News {.initial-accent}
 :::
 ::: {.section-main}
 
-::: {.home-news-entry}
-<div>
-<strong>Owl Lab website launched.</strong>
-<span>Owl Lab 网站上线。</span>
+```{=html}
+<div class="home-news-entry">
+  <div>
+    <strong>Congratulations to our Qingke team on winning First Prize and the Outstanding Team Award in the Literature Review Competition of Nanjing University’s Early Research Training Program for First-Year Students!</strong>
+  </div>
+  <time class="news-date" datetime="2026-12-11">2026.12.11</time>
 </div>
-<span class="news-date">2026.09.27</span>
-:::
+<div class="home-news-entry">
+  <div>
+    <strong>Welcome to Owl Lab, Ruixuan, Ziming and Aolin!</strong>
+  </div>
+  <time class="news-date" datetime="2026-12-09">2026.12.09</time>
+</div>
+<div class="home-news-entry">
+  <div>
+    <strong>Welcome to Owl Lab, Xinrui and Jingmei!</strong>
+  </div>
+  <time class="news-date" datetime="2026-11-26">2026.11.26</time>
+</div>
+```
 
 [More news →](news.qmd){.text-link}
 :::

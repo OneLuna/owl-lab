@@ -10,8 +10,35 @@ description: "Owl Lab news"
 :::
 
 ::: {.prose}
-::: {.news-entry}
-<span class="news-date">2026.09.27</span>
-<div><h2>Owl Lab website launched.</h2><p>Owl Lab 网站上线。</p></div>
-:::
+```{=html}
+<div class="news-entry">
+  <div>
+    <h2>Congratulations to our Qingke team on winning First Prize and the Outstanding Team Award in the Literature Review Competition of Nanjing University’s Early Research Training Program for First-Year Students!</h2>
+    <p lang="zh">祝贺青科小队荣获南京大学新生早期训练计划文献综述大赛一等奖和优秀团队奖！</p>
+    <img src="../assets/news/qingke-2026-12-11.jpg" width="1800" height="1200" alt="First Prize and Outstanding Team Award certificates for the Qingke team">
+  </div>
+  <time class="news-date" datetime="2026-12-11">2026.12.11</time>
+</div>
+<div class="news-entry">
+  <div>
+    <h2>Welcome to Owl Lab, Ruixuan, Ziming and Aolin!</h2>
+    <p lang="zh">欢迎睿轩、梓铭、奥林加入 Owl Lab！</p>
+  </div>
+  <time class="news-date" datetime="2026-12-09">2026.12.09</time>
+</div>
+<div class="news-entry">
+  <div>
+    <h2>Welcome to Owl Lab, Xinrui and Jingmei!</h2>
+    <p lang="zh">欢迎欣蕊和婧媚加入 Owl Lab！</p>
+  </div>
+  <time class="news-date" datetime="2026-11-26">2026.11.26</time>
+</div>
+<div class="news-entry">
+  <div>
+    <h2>Owl Lab website launched.</h2>
+    <p lang="zh">Owl Lab 网站上线。</p>
+  </div>
+  <time class="news-date" datetime="2026-09-27">2026.09.27</time>
+</div>
+```
 :::

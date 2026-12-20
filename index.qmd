@@ -96,13 +96,26 @@ Assistant Professor / Research Fellow
 :::
 ::: {.section-main}
 
-::: {.home-news-entry}
-<div>
-<strong>Owl Lab website launched.</strong>
-<span>Owl Lab 网站上线。</span>
+```{=html}
+<div class="home-news-entry">
+  <div>
+    <strong>祝贺青科小队荣获南京大学新生早期训练计划文献综述大赛一等奖和优秀团队奖！</strong>
+  </div>
+  <time class="news-date" datetime="2026-12-11">2026.12.11</time>
 </div>
-<span class="news-date">2026.09.27</span>
-:::
+<div class="home-news-entry">
+  <div>
+    <strong>欢迎睿轩、梓铭、奥林加入 Owl Lab！</strong>
+  </div>
+  <time class="news-date" datetime="2026-12-09">2026.12.09</time>
+</div>
+<div class="home-news-entry">
+  <div>
+    <strong>欢迎欣蕊和婧媚加入 Owl Lab！</strong>
+  </div>
+  <time class="news-date" datetime="2026-11-26">2026.11.26</time>
+</div>
+```
 
 [更多动态 →](news.qmd){.text-link}
 :::
