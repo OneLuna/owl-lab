@@ -311,6 +311,7 @@ main.content {
 
 .join-intro { grid-template-columns: 1fr; gap: 1.5rem; }
 .join-intro .lede { margin: 0; max-width: 46ch; }
+html[lang="zh-Hans"] .join-intro .lede { letter-spacing: .045em; line-height: 1.65; text-wrap: balance; }
 html[lang="en"] .join-intro .lede { font-family: $font-family-sans-serif; font-size: 1.12rem; line-height: 1.65; letter-spacing: .005em; }
 .join-framework { display: flex; align-items: baseline; flex-wrap: wrap; gap: clamp(.75rem, 2vw, 1.5rem); padding: clamp(3.5rem, 7vw, 6rem) 0; border-bottom: 1px solid var(--ink); font: 400 clamp(2.4rem, 6vw, 5.25rem)/1 $font-family-serif; letter-spacing: -.04em; }
 .join-framework span:first-child { color: var(--nju-purple); }
