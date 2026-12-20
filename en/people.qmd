@@ -36,11 +36,12 @@ School of Architecture and Urban Planning, Nanjing University
 ![](../assets/people/li-yuting.jpeg){.person-photo .student-photo alt="李雨婷"}
 
 ::: {.person-details}
-### 李雨婷
-<p class="student-meta">Professional master’s student · 2024–present</p>
-<p>Studies urban tree morphology, microclimate and human thermal comfort, with attention to how canopy form and density shape near-ground conditions.</p>
+<h3>李雨婷</h3>
+<p class="student-meta">Professional master’s in architecture · 2024–present</p>
+<p>Jinan, Shandong · Cancer · ENFJ</p>
+<p class="student-focus">How the three-dimensional form of urban trees affects near-ground microclimates and outdoor thermal comfort.</p>
 <p class="student-contact"><a href="mailto:522024360021@smail.nju.edu.cn">522024360021@smail.nju.edu.cn</a></p>
-<p class="student-hobby">Interests: fitness, pet care and trying new challenges.</p>
+<p class="student-hobby">Interests: Fitness, pets and new challenges.</p>
 :::
 :::
 
@@ -48,11 +49,38 @@ School of Architecture and Urban Planning, Nanjing University
 ![](../assets/people/chen-jiajing.jpeg){.person-photo .student-photo alt="陈佳静"}
 
 ::: {.person-details}
-### 陈佳静
-<p class="student-meta">Professional master’s student · 2025–present</p>
-<p>Interested in surrogate modelling for urban microclimate and vegetation optimisation for improving outdoor thermal comfort.</p>
+<h3>陈佳静</h3>
+<p class="student-meta">Professional master’s in architecture · 2025–present</p>
+<p>Taizhou, Zhejiang · Libra · INTP</p>
+<p class="student-focus">Microclimate surrogate modelling and planting design for outdoor thermal comfort.</p>
 <p class="student-contact"><a href="mailto:jiajingchen@smail.nju.edu.cn">jiajingchen@smail.nju.edu.cn</a></p>
-<p class="student-hobby">Interests: crafts, mystery programmes, board games, travel and city walks.</p>
+<p class="student-hobby">Interests: Crafts, detective shows, board games, travel and city walks.</p>
+:::
+:::
+
+::: {.graduate-profile .student-profile}
+![](../assets/people/qu-xinrui.jpeg){.person-photo .student-photo alt="曲欣蕊"}
+
+::: {.person-details}
+<h3>曲欣蕊</h3>
+<p class="student-meta">Research master’s in architecture (urban studies) · 2026–present</p>
+<p>Dalian, Liaoning · Cancer · ENFJ</p>
+<p class="student-focus">How outdoor thermal comfort and visual surroundings relate to human activity, and how well spaces support those activities.</p>
+<p class="student-contact"><a href="mailto:502026360017@smail.nju.edu.cn">502026360017@smail.nju.edu.cn</a></p>
+<p class="student-hobby">Interests: Reading, journaling, travel and baking.</p>
+:::
+:::
+
+::: {.graduate-profile .student-profile}
+![](../assets/people/li-jingmei.jpeg){.person-photo .student-photo alt="李婧媚"}
+
+::: {.person-details}
+<h3>李婧媚</h3>
+<p class="student-meta">Professional master’s in architecture · 2026–present</p>
+<p>Liaocheng, Shandong · Scorpio · ESFJ</p>
+<p class="student-focus">Improving outdoor microclimates in older neighbourhoods, with a focus on how planting layouts and built features affect thermal comfort.</p>
+<p class="student-contact"><a href="mailto:jmira@smail.nju.edu.cn">jmira@smail.nju.edu.cn</a></p>
+<p class="student-hobby">Interests: Reading, exhibitions, exploring shops, walks, TV dramas, music and food.</p>
 :::
 :::
 :::
@@ -60,45 +88,115 @@ School of Architecture and Urban Planning, Nanjing University
 ::: {.people-section .current-projects}
 ## Current Projects
 
-::: {.student-project data-project-id="qingke"}
-### Qingke project
-<p class="project-period">April–December 2026</p>
-<p class="project-summary">Focuses on environmental attributes of campus public spaces, microclimatic performance, and patterns of resting behaviour.</p>
+::: {.student-project data-project-id="dachuang-campus"}
+### Undergraduate Innovation Project
+
+<p class="project-summary">Using Vision–Language Models to Sense Behaviour and Study Environmental Adaptation in Campus Public Spaces</p>
+<p class="project-period">December 2026 – December 2027</p>
 
 ::: {.project-members}
 ::: {.student-profile}
 ![](../assets/people/feng-kuangyao.jpeg){.person-photo .student-photo alt="冯匡尧"}
-<h3>冯匡尧</h3>
+
+<h3>冯匡尧 <small>(Team lead)</small></h3>
 <p class="student-meta">Smart Human Settlements Experimental Program undergraduate · 2025–present</p>
-<p class="student-focus">Focuses on relationships between microclimate conditions and use of campus public spaces.</p>
+<p>Yancheng, Jiangsu · Gemini · INFP</p>
+<p class="student-focus">How microclimate relates to the use of campus public spaces.</p>
 <p class="student-contact"><a href="mailto:251294002@smail.nju.edu.cn">251294002@smail.nju.edu.cn</a></p>
-<p class="student-hobby">Interests: music and model building.</p>
+<p class="student-hobby">Interests: Music and model building.</p>
 :::
+
 ::: {.student-profile}
 ![](../assets/people/dai-xincheng.jpeg){.person-photo .student-photo alt="戴心诚"}
+
 <h3>戴心诚</h3>
 <p class="student-meta">Smart Human Settlements Experimental Program undergraduate · 2025–present</p>
-<p class="student-focus">Focuses on data analysis, front-end work and visualisation for project documentation and communication.</p>
+<p>Changzhou, Jiangsu · Cancer · ENFP</p>
+<p class="student-focus">Data analysis, front-end development and visualisation for organising and presenting project work.</p>
 <p class="student-contact"><a href="mailto:251294015@smail.nju.edu.cn">251294015@smail.nju.edu.cn</a></p>
-<p class="student-hobby">Interests: hiking, photography and visual design.</p>
+<p class="student-hobby">Interests: Hiking, photography and visual design.</p>
 :::
+
 ::: {.student-profile}
 ![](../assets/people/liu-haoyu.jpeg){.person-photo .student-photo alt="刘浩宇"}
+
 <h3>刘浩宇</h3>
 <p class="student-meta">Smart Human Settlements Experimental Program undergraduate · 2025–present</p>
-<p class="student-focus">Focuses on computer vision and multimodal models for observing environmental behaviour.</p>
+<p>Changzhou, Jiangsu · Taurus · INTP</p>
+<p class="student-focus">Computer vision and multimodal models for observing behaviour in context.</p>
 <p class="student-contact"><a href="mailto:251294016@smail.nju.edu.cn">251294016@smail.nju.edu.cn</a></p>
 <p class="student-hobby">Interests: Go.</p>
 :::
+
 ::: {.student-profile}
 ![](../assets/people/sun-yijia.jpeg){.person-photo .student-photo alt="孙乙珈"}
+
 <h3>孙乙珈</h3>
 <p class="student-meta">Smart Human Settlements Experimental Program undergraduate · 2025–present</p>
-<p class="student-focus">Focuses on processing microclimate and behavioural-observation data and examining their relationships.</p>
+<p>Ankang, Shaanxi · Gemini · ENFJ</p>
+<p class="student-focus">Processing and linking microclimate data and behavioural observations.</p>
 <p class="student-contact"><a href="mailto:251293005@nju.edu.cn">251293005@nju.edu.cn</a></p>
-<p class="student-hobby">Interests: calligraphy, reading and piano.</p>
+<p class="student-hobby">Interests: Calligraphy, reading and piano.</p>
 :::
 :::
+:::
+:::
+
+::: {.people-section .current-projects}
+
+::: {.student-project data-project-id="dachuang-sport"}
+### Undergraduate Innovation Project
+
+<p class="project-summary">Using Drone Imagery to Sense Outdoor Sports Activity and Study Climate Adaptation on Campus</p>
+<p class="project-period">December 2026 – December 2028</p>
+
+::: {.project-members}
+::: {.student-profile}
+![](../assets/people/you-ruixuan.jpeg){.person-photo .student-photo alt="游睿轩"}
+
+<h3>游睿轩 <small>(Team lead)</small></h3>
+<p class="student-meta">Smart Human Settlements Experimental Program undergraduate · 2025–present</p>
+<p>Changzhou, Jiangsu · Scorpio · ISTJ</p>
+<p class="student-focus">How public space renewal can improve people’s experience.</p>
+<p class="student-contact"><a href="mailto:251294014@smail.nju.edu.cn">251294014@smail.nju.edu.cn</a></p>
+<p class="student-hobby">Interests: Football, writing and performing arts.</p>
+:::
+
+::: {.student-profile}
+![](../assets/people/feng-ziming.jpeg){.person-photo .student-photo alt="冯梓铭"}
+
+<h3>冯梓铭</h3>
+<p class="student-meta">Smart Human Settlements Experimental Program undergraduate · 2025–present</p>
+<p>Huoqiu, Anhui · Aquarius · INFJ</p>
+<p class="student-focus">How thermal conditions relate to activity in public spaces.</p>
+<p class="student-contact"><a href="mailto:251294003@smail.nju.edu.cn">251294003@smail.nju.edu.cn</a></p>
+<p class="student-hobby">Interests: Travel and philosophy.</p>
+:::
+
+::: {.student-profile}
+![](../assets/people/kang-aolin.png){.person-photo .student-photo alt="康奥林"}
+
+<h3>康奥林</h3>
+<p class="student-meta">Smart Human Settlements Experimental Program undergraduate · 2025–present</p>
+<p>Luzhou, Sichuan · Gemini · ISTP</p>
+<p class="student-focus">How microclimates affect perception and behaviour, and applications of multimodal AI.</p>
+<p class="student-contact"><a href="mailto:251293003@smail.nju.edu.cn">251293003@smail.nju.edu.cn</a></p>
+<p class="student-hobby">Interests: Table tennis, travel, Honor of Kings and Delta Force.</p>
+:::
+:::
+:::
+:::
+
+::: {.people-section}
+## Completed Projects
+
+::: {.student-project data-project-id="qingke"}
+### Qingke Project
+
+<p class="project-summary">Identifying Patterns of Behaviour in Campus Public Spaces in Response to Microclimate</p>
+<p class="project-period">April–December 2026</p>
+
+Team members: 冯匡尧 (team lead), 戴心诚, 刘浩宇, 孙乙珈
 :::
 :::
 

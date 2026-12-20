@@ -1,19 +1,37 @@
 # Copy templates/project.yml for each verified project.
 # Keep these records broad and public-facing. Detailed working notes belong
 # outside the website until they have been cleared for publication.
-- id: "qingke"
+- id: "dachuang-campus"
   status: "active"
   visibility: "public"
-  title: "Qingke project"
-  title_zh: "青科项目"
+  title: "Using Vision–Language Models to Sense Behaviour and Study Environmental Adaptation in Campus Public Spaces"
+  title_zh: "基于视觉语言模型的校园公共空间行为智能感知与环境适应研究"
+  period: "December 2026 – December 2027"
+  period_zh: "2026年12月—2027年12月"
+  leader_id: "feng-kuangyao"
+  member_ids: ["feng-kuangyao","dai-xincheng","liu-haoyu","sun-yijia"]
+  route: ""
+
+- id: "dachuang-sport"
+  status: "active"
+  visibility: "public"
+  title: "Using Drone Imagery to Sense Outdoor Sports Activity and Study Climate Adaptation on Campus"
+  title_zh: "基于无人机视觉的校园户外运动行为智能感知与气候适应研究"
+  period: "December 2026 – December 2028"
+  period_zh: "2026年12月—2028年12月"
+  leader_id: "you-ruixuan"
+  member_ids: ["you-ruixuan","feng-ziming","kang-aolin"]
+  route: ""
+
+- id: "qingke"
+  status: "completed"
+  visibility: "public"
+  title: "Identifying Patterns of Behaviour in Campus Public Spaces in Response to Microclimate"
+  title_zh: "微气候驱动下的校园公共空间行为模式识别"
   period: "April–December 2026"
   period_zh: "2026年4月—2026年12月"
-  summary: "Focuses on environmental attributes of campus public spaces, microclimatic performance, and patterns of resting behaviour."
-  summary_zh: "关注校园公共空间中的环境属性、微气候表现及休憩行为特征。"
-  member_ids:
-    - "feng-kuangyao"
-    - "dai-xincheng"
-    - "liu-haoyu"
+  leader_id: "feng-kuangyao"
+  member_ids: ["feng-kuangyao","dai-xincheng","liu-haoyu","sun-yijia"]
   route: ""
 
 - id: "age-friendly-walking-heat-exposure"
