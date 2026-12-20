@@ -6,7 +6,7 @@ description: "Owl Lab news"
 
 ::: {.page-intro}
 # News {.page-title .initial-accent}
-<p class="lede">Short chronological notes on research, teaching, sharing, and the group as it develops.</p>
+<p class="lede">Moments that matter to us</p>
 :::
 
 ::: {.prose}

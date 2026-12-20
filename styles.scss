@@ -254,6 +254,14 @@ main.content {
 .page-intro { padding: 6rem 0 4rem; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: .45fr 1fr; gap: 5vw; }
 .page-intro h1, .page-title { font: 400 clamp(3rem,7vw,6.5rem)/.95 $font-family-serif; margin: 0; letter-spacing: -.05em; }
 .page-intro .lede { font: 400 clamp(1.2rem,2vw,1.65rem)/1.45 $font-family-serif; max-width: 38ch; word-spacing: .04em; }
+.page-intro:where(#people, #news, #research) > .lede {
+  letter-spacing: normal;
+  &:lang(zh) {
+    letter-spacing: .045em;
+    line-height: 1.65;
+    text-wrap: balance;
+  }
+}
 .prose { max-width: 720px; margin: 4rem auto; }
 .prose h2 { font-family: $font-family-serif; font-weight: 400; margin-top: 3.5rem; }
 .entry { display: grid; grid-template-columns: 8rem 1fr; gap: 2rem; padding: 1.6rem 0; border-top: 1px solid var(--line); }

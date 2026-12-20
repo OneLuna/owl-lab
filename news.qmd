@@ -6,7 +6,7 @@ description: "Owl Lab 动态"
 
 ::: {.page-intro}
 # News {.page-title .initial-accent}
-<p class="lede">研究、教学、分享与团队发展的简短时间记录。</p>
+<p class="lede">记录我们的重要时刻</p>
 :::
 
 ::: {.prose}

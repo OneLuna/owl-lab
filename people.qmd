@@ -6,7 +6,7 @@ description: "Owl Lab 成员与加入方式"
 
 ::: {.page-intro .people-intro}
 # People {.page-title .initial-accent}
-<p class="lede">Owl Lab 持续成长中，以下是一起研究、学习和工作的团队成员。</p>
+<p class="lede">Owl Lab 持续成长中，以下是<span class="keep-together">一起研究</span>、学习和工作的团队成员。</p>
 :::
 
 ::: {.people-section .pi-section}
@@ -92,7 +92,7 @@ School of Architecture and Urban Planning, Nanjing University
 ### 大创项目
 
 <p class="project-summary">基于视觉语言模型的校园公共空间行为智能感知与环境适应研究</p>
-<p class="project-period">2026年12月—2027年12月</p>
+<p class="project-period">2026.12 – 2027.12</p>
 
 ::: {.project-members}
 ::: {.student-profile}
@@ -148,7 +148,7 @@ School of Architecture and Urban Planning, Nanjing University
 ### 大创项目
 
 <p class="project-summary">基于无人机视觉的校园户外运动行为智能感知与气候适应研究</p>
-<p class="project-period">2026年12月—2028年12月</p>
+<p class="project-period">2026.12 – 2028.12</p>
 
 ::: {.project-members}
 ::: {.student-profile}
@@ -197,6 +197,8 @@ School of Architecture and Urban Planning, Nanjing University
 <p class="project-period">2026年4月—2026年12月</p>
 
 项目成员：冯匡尧（组长）、戴心诚、刘浩宇、孙乙珈
+
+本项目获南京大学新生早期训练计划文献综述大赛一等奖和优秀团队奖。
 :::
 :::
 
